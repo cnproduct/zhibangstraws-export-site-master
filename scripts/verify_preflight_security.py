@@ -14,6 +14,7 @@ ROOT = Path(__file__).resolve().parent.parent
 DIST_DIR = ROOT / "dist"
 
 FORBIDDEN_EMAILS = [
+    r"[a-zA-Z0-9._%+-]+@cutleryoem\.com",
     r"[a-zA-Z0-9._%+-]+@widewaygroup\.com",
     r"[a-zA-Z0-9._%+-]+@shdhygiene\.com",
     r"[a-zA-Z0-9._%+-]+@shoppingbagoem\.com",
@@ -24,6 +25,7 @@ FORBIDDEN_EMAILS = [
 ]
 
 FORBIDDEN_DOMAINS = [
+    r"cutleryoem\.com",
     r"shoppingbagoem\.com",
     r"customgiftboxoem\.com",
     r"customcartonoem\.com",

@@ -90,7 +90,7 @@ def run_benchmark(dist_dir: Path, expected_skus: int = 124) -> tuple[int, list[t
 
     # 10. Direct Inquiry Form & Zero Template Leakage
     contact_txt = (dist_dir / "contact" / "index.html").read_text(encoding="utf-8", errors="ignore") if (dist_dir / "contact" / "index.html").exists() else ""
-    ok10 = (("sales@spiralstrawoem.com" in contact_txt or "sales@cutleryoem.com" in contact_txt) and "factoryRfqForm" in idx_txt)
+    ok10 = (("sales@spiralstrawoem.com" in contact_txt or "sales@customcharmsoem.com" in contact_txt) and "factoryRfqForm" in idx_txt)
     results.append(("10. Universal RFQ Desk & Form Isolation", 10 if ok10 else 0, "OK" if ok10 else "Inquiry routing incomplete"))
 
     total_score = sum(r[1] for r in results)
