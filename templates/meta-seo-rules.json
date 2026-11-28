@@ -1,0 +1,21 @@
+{
+  "site_name": "ZHIBANG",
+  "domain": "spiralstrawoem.com",
+  "canonical_base": "https://www.spiralstrawoem.com",
+  "title_rules": {
+    "max_length": 68,
+    "suffix": " | ZHIBANG Factory",
+    "must_contain_brand": true
+  },
+  "description_rules": {
+    "min_length": 145,
+    "max_length": 165,
+    "must_contain_cta": true,
+    "cta_phrases": ["Inquire for factory direct pricing & free samples.", "Contact direct factory for rapid quote & sample dispatch.", "Request factory catalog & low MOQ trial quote."]
+  },
+  "keywords_rules": {
+    "min_count": 5,
+    "max_count": 10,
+    "source": "templates/chatgpt-google-trends-top10-keywords.json"
+  }
+}

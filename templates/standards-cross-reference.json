@@ -1,0 +1,32 @@
+{
+  "crosswalk": [
+    {
+      "test_domain": "Food Contact Plastics Migration",
+      "US": "FDA 21 CFR 177.1315 / 177.1520",
+      "EU": "EU 10/2011 & EC 1935/2004",
+      "Germany": "LFGB Section 30 & 31",
+      "ISO_ASTM": "EN 1186 Total Migration / ISO 177"
+    },
+    {
+      "test_domain": "Heavy Metals & Phthalates",
+      "US": "CPSIA / ASTM F963 / CA Prop 65 (Lead <90ppm, Phthalates <0.1%)",
+      "EU": "REACH Annex XVII (AZO Dyes, RoHS, Heavy Metals)",
+      "Germany": "DIN 53160 Saliva & Sweat Fastness",
+      "ISO_ASTM": "ASTM D3421 / ISO 8124-3"
+    },
+    {
+      "test_domain": "Reusable Durability & Dishwasher Resistance",
+      "US": "ASTM D523 Impact & Drop Test",
+      "EU": "EU PPWR 2025/40 Reusable Compliance / EN 12875 Dishwasher Proof",
+      "Germany": "TÜV Rheinland Reusability Test",
+      "ISO_ASTM": "ISO 2859-1 Sampling Inspection"
+    },
+    {
+      "test_domain": "Final Lot Quality Acceptance",
+      "US": "ANSI/ASQ Z1.4 Normal Inspection",
+      "EU": "ISO 2859-1 Level II",
+      "Germany": "DIN ISO 2859-1",
+      "ISO_ASTM": "AQL 1.5 Major / 2.5 Minor"
+    }
+  ]
+}

@@ -1,0 +1,1185 @@
+{
+  "00_kb_governance": {
+    "framework": "RenWork V3.0",
+    "status": "public_summary",
+    "public_claim_gate": "PASSED"
+  },
+  "01_sources_permissions": {
+    "primary_source": "Alibaba 1688 Verified Factory Store (shop8396m04208a78.1688.com)",
+    "captured_at": "2026-11-28"
+  },
+  "02_company_identity": {
+    "name_en": "Shishi Zhibang Accessories Factory",
+    "name_zh": "石狮市智邦辅料厂",
+    "brand": "ZHIBANG",
+    "founded": "2023-03-10",
+    "address": "Industrial Park, Shishi City, Quanzhou, Fujian Province, China",
+    "address_zh": "福建省泉州市石狮市工业园区",
+    "port": "Xiamen Port",
+    "port_secondary": "Quanzhou Port",
+    "repeat_buyer_rate": "58.0%",
+    "service_score": "4.0 / 5.0 (Product Experience 5.0 / 5.0)",
+    "email": "sales@spiralstrawoem.com",
+    "phone": "+86-158-8097-4156"
+  },
+  "03_brand_messaging": {
+    "slogan": "Custom Reusable PETG Spiral Straws, Silicone Straw Covers, Party Favors & Novelty Stationery OEM/ODM Direct Manufacturer",
+    "pillars": [
+      "Direct Factory in Shishi Garment Accessories & Plastics Hub (Fujian)",
+      "195+ Theme Molds Ready: Gaming, Sports, Holiday & Summer Beach",
+      "100-200 Pc Low MOQ Trial to Rapid 48-Hour Sample Dispatch"
+    ]
+  },
+  "04_product_catalog": {
+    "categories_count": 6,
+    "curated_skus": 124,
+    "products": [
+      {
+        "sku": "ZB-0001",
+        "name": "Factory Direct OEM Trendy 67 Meme Number Novelty Spiral Crazy Loop Reusable PETG Pvc Straw Charms - FOB Xiamen Rapid Dispatch",
+        "category": "cartoon-pvc-straw-charms",
+        "material": "Food-Grade BPA-Free PETG (Straws) / Soft PVC (Charms) / Food-Grade Silicone (Covers)",
+        "moq": "200 pcs",
+        "price_usd": "$0.10",
+        "lead_time": "2-5 days sample, 7-15 days bulk"
+      },
+      {
+        "sku": "ZB-0002",
+        "name": "Wholesale Custom St. Patrick's Day Shamrock Lucky Green Irish Shamrock Green Festival Crazy Loop Straws - Low MOQ Trial OEM",
+        "category": "spiral-drinking-straws",
+        "material": "Food-Grade BPA-Free PETG (Straws) / Soft PVC (Charms) / Food-Grade Silicone (Covers)",
+        "moq": "200 pcs",
+        "price_usd": "$0.10",
+        "lead_time": "2-5 days sample, 7-15 days bulk"
+      },
+      {
+        "sku": "ZB-0003",
+        "name": "BPA-Free Food-Grade Futuristic Robot Tech Character Spiral Crazy Loop Reusable PETG Curly Drinking Straws - Party & Event Supplies",
+        "category": "spiral-drinking-straws",
+        "material": "Food-Grade BPA-Free PETG (Straws) / Soft PVC (Charms) / Food-Grade Silicone (Covers)",
+        "moq": "200 pcs",
+        "price_usd": "$0.10",
+        "lead_time": "2-5 days sample, 7-15 days bulk"
+      },
+      {
+        "sku": "ZB-0004",
+        "name": "Custom Logo Bulk Festive Christmas Santa & Snowman Spiral Crazy Loop Reusable PETG Petg Party Straws - Tumbler & Drinkware Gift",
+        "category": "spiral-drinking-straws",
+        "material": "Food-Grade BPA-Free PETG (Straws) / Soft PVC (Charms) / Food-Grade Silicone (Covers)",
+        "moq": "200 pcs",
+        "price_usd": "$0.10",
+        "lead_time": "2-5 days sample, 7-15 days bulk"
+      },
+      {
+        "sku": "ZB-0005",
+        "name": "Reusable Eco-Friendly Plant Theme Adventure Gaming Zombie Pop Culture Gaming Party Cup Decorations - Custom Packaging Available",
+        "category": "cartoon-pvc-straw-charms",
+        "material": "Food-Grade BPA-Free PETG (Straws) / Soft PVC (Charms) / Food-Grade Silicone (Covers)",
+        "moq": "200 pcs",
+        "price_usd": "$0.10",
+        "lead_time": "2-5 days sample, 7-15 days bulk"
+      },
+      {
+        "sku": "ZB-0006",
+        "name": "Amazon Hot-Selling Pixel Craft Block Gaming Theme Gaming Controller Video Game Console Reusable Spiral Straws - Food Contact Safe Certified",
+        "category": "spiral-drinking-straws",
+        "material": "Food-Grade BPA-Free PETG (Straws) / Soft PVC (Charms) / Food-Grade Silicone (Covers)",
+        "moq": "200 pcs",
+        "price_usd": "$0.10",
+        "lead_time": "2-5 days sample, 7-15 days bulk"
+      },
+      {
+        "sku": "ZB-0007",
+        "name": "Party Favor Bulk Soccer Football Sports Champion Spiral Crazy Loop Reusable PETG Crazy Loop Straws - FOB Xiamen Rapid Dispatch",
+        "category": "spiral-drinking-straws",
+        "material": "Food-Grade BPA-Free PETG (Straws) / Soft PVC (Charms) / Food-Grade Silicone (Covers)",
+        "moq": "200 pcs",
+        "price_usd": "$0.10",
+        "lead_time": "2-5 days sample, 7-15 days bulk"
+      },
+      {
+        "sku": "ZB-0008",
+        "name": "Direct Manufacturer Medical Nurse Healthcare Pink Theme Spiral Crazy Loop Reusable PETG Curly Drinking Straws - Low MOQ Trial OEM",
+        "category": "spiral-drinking-straws",
+        "material": "Food-Grade BPA-Free PETG (Straws) / Soft PVC (Charms) / Food-Grade Silicone (Covers)",
+        "moq": "200 pcs",
+        "price_usd": "$0.10",
+        "lead_time": "2-5 days sample, 7-15 days bulk"
+      },
+      {
+        "sku": "ZB-0009",
+        "name": "Factory Direct OEM Romantic Valentine Love Heart & Teddy Drinkware Tumbler Straw Accessory Petg Party Straws - Party & Event Supplies",
+        "category": "spiral-drinking-straws",
+        "material": "Food-Grade BPA-Free PETG (Straws) / Soft PVC (Charms) / Food-Grade Silicone (Covers)",
+        "moq": "200 pcs",
+        "price_usd": "$0.10",
+        "lead_time": "2-5 days sample, 7-15 days bulk"
+      },
+      {
+        "sku": "ZB-0010",
+        "name": "Wholesale Custom Soccer Football Sports Champion Spiral Crazy Loop Reusable PETG Novelty Tumbler Straws - Tumbler & Drinkware Gift",
+        "category": "spiral-drinking-straws",
+        "material": "Food-Grade BPA-Free PETG (Straws) / Soft PVC (Charms) / Food-Grade Silicone (Covers)",
+        "moq": "200 pcs",
+        "price_usd": "$0.10",
+        "lead_time": "2-5 days sample, 7-15 days bulk"
+      },
+      {
+        "sku": "ZB-0011",
+        "name": "BPA-Free Food-Grade Tropical Hawaii Beach & Palm Tree Sunny Summer Beach & Ocean Holiday Pvc Straw Charms - Custom Packaging Available",
+        "category": "cartoon-pvc-straw-charms",
+        "material": "Food-Grade BPA-Free PETG (Straws) / Soft PVC (Charms) / Food-Grade Silicone (Covers)",
+        "moq": "200 pcs",
+        "price_usd": "$0.10",
+        "lead_time": "2-5 days sample, 7-15 days bulk"
+      },
+      {
+        "sku": "ZB-0012",
+        "name": "Custom Logo Bulk Mystic Undersea Mermaid Fantasy Spiral Crazy Loop Reusable PETG Crazy Loop Straws - Food Contact Safe Certified",
+        "category": "spiral-drinking-straws",
+        "material": "Food-Grade BPA-Free PETG (Straws) / Soft PVC (Charms) / Food-Grade Silicone (Covers)",
+        "moq": "200 pcs",
+        "price_usd": "$0.10",
+        "lead_time": "2-5 days sample, 7-15 days bulk"
+      },
+      {
+        "sku": "ZB-0013",
+        "name": "Reusable Eco-Friendly Spiral Crazy Loop Reusable PETG Drinkware Tumbler Straw Accessory Curly Drinking Straws - FOB Xiamen Rapid Dispatch",
+        "category": "spiral-drinking-straws",
+        "material": "Food-Grade BPA-Free PETG (Straws) / Soft PVC (Charms) / Food-Grade Silicone (Covers)",
+        "moq": "200 pcs",
+        "price_usd": "$0.10",
+        "lead_time": "2-5 days sample, 7-15 days bulk"
+      },
+      {
+        "sku": "ZB-0014",
+        "name": "Amazon Hot-Selling Spiral Crazy Loop Reusable PETG Drinkware Tumbler Straw Accessory Petg Party Straws - Low MOQ Trial OEM",
+        "category": "spiral-drinking-straws",
+        "material": "Food-Grade BPA-Free PETG (Straws) / Soft PVC (Charms) / Food-Grade Silicone (Covers)",
+        "moq": "200 pcs",
+        "price_usd": "$0.10",
+        "lead_time": "2-5 days sample, 7-15 days bulk"
+      },
+      {
+        "sku": "ZB-0015",
+        "name": "Party Favor Bulk Spiral Crazy Loop Reusable PETG Drinkware Tumbler Straw Accessory Novelty Tumbler Straws - Party & Event Supplies",
+        "category": "spiral-drinking-straws",
+        "material": "Food-Grade BPA-Free PETG (Straws) / Soft PVC (Charms) / Food-Grade Silicone (Covers)",
+        "moq": "200 pcs",
+        "price_usd": "$0.10",
+        "lead_time": "2-5 days sample, 7-15 days bulk"
+      },
+      {
+        "sku": "ZB-0016",
+        "name": "Direct Manufacturer Baseball Sports Match Helmet & Glove Spiral Crazy Loop Reusable PETG Reusable Spiral Straws - Tumbler & Drinkware Gift",
+        "category": "spiral-drinking-straws",
+        "material": "Food-Grade BPA-Free PETG (Straws) / Soft PVC (Charms) / Food-Grade Silicone (Covers)",
+        "moq": "200 pcs",
+        "price_usd": "$0.10",
+        "lead_time": "2-5 days sample, 7-15 days bulk"
+      },
+      {
+        "sku": "ZB-0017",
+        "name": "Factory Direct OEM Spiral Crazy Loop Reusable PETG Drinkware Tumbler Straw Accessory Crazy Loop Straws - Custom Packaging Available",
+        "category": "spiral-drinking-straws",
+        "material": "Food-Grade BPA-Free PETG (Straws) / Soft PVC (Charms) / Food-Grade Silicone (Covers)",
+        "moq": "200 pcs",
+        "price_usd": "$0.10",
+        "lead_time": "2-5 days sample, 7-15 days bulk"
+      },
+      {
+        "sku": "ZB-0018",
+        "name": "Wholesale Custom Spiral Crazy Loop Reusable PETG Drinkware Tumbler Straw Accessory Curly Drinking Straws - Food Contact Safe Certified",
+        "category": "spiral-drinking-straws",
+        "material": "Food-Grade BPA-Free PETG (Straws) / Soft PVC (Charms) / Food-Grade Silicone (Covers)",
+        "moq": "200 pcs",
+        "price_usd": "$0.10",
+        "lead_time": "2-5 days sample, 7-15 days bulk"
+      },
+      {
+        "sku": "ZB-0019",
+        "name": "BPA-Free Food-Grade Spiral Crazy Loop Reusable PETG Drinkware Tumbler Straw Accessory Petg Party Straws - FOB Xiamen Rapid Dispatch",
+        "category": "spiral-drinking-straws",
+        "material": "Food-Grade BPA-Free PETG (Straws) / Soft PVC (Charms) / Food-Grade Silicone (Covers)",
+        "moq": "200 pcs",
+        "price_usd": "$0.10",
+        "lead_time": "2-5 days sample, 7-15 days bulk"
+      },
+      {
+        "sku": "ZB-0020",
+        "name": "Custom Logo Bulk Mystic Undersea Mermaid Fantasy Spiral Crazy Loop Reusable PETG Novelty Tumbler Straws - Low MOQ Trial OEM",
+        "category": "spiral-drinking-straws",
+        "material": "Food-Grade BPA-Free PETG (Straws) / Soft PVC (Charms) / Food-Grade Silicone (Covers)",
+        "moq": "200 pcs",
+        "price_usd": "$0.10",
+        "lead_time": "2-5 days sample, 7-15 days bulk"
+      },
+      {
+        "sku": "ZB-0021",
+        "name": "Reusable Eco-Friendly Spiral Crazy Loop Reusable PETG Drinkware Tumbler Straw Accessory Reusable Spiral Straws - Party & Event Supplies",
+        "category": "spiral-drinking-straws",
+        "material": "Food-Grade BPA-Free PETG (Straws) / Soft PVC (Charms) / Food-Grade Silicone (Covers)",
+        "moq": "200 pcs",
+        "price_usd": "$0.10",
+        "lead_time": "2-5 days sample, 7-15 days bulk"
+      },
+      {
+        "sku": "ZB-0022",
+        "name": "Amazon Hot-Selling Spiral Crazy Loop Reusable PETG Drinkware Tumbler Straw Accessory Crazy Loop Straws - Tumbler & Drinkware Gift",
+        "category": "spiral-drinking-straws",
+        "material": "Food-Grade BPA-Free PETG (Straws) / Soft PVC (Charms) / Food-Grade Silicone (Covers)",
+        "moq": "200 pcs",
+        "price_usd": "$0.10",
+        "lead_time": "2-5 days sample, 7-15 days bulk"
+      },
+      {
+        "sku": "ZB-0023",
+        "name": "Party Favor Bulk Spiral Crazy Loop Reusable PETG Drinkware Tumbler Straw Accessory Curly Drinking Straws - Custom Packaging Available",
+        "category": "spiral-drinking-straws",
+        "material": "Food-Grade BPA-Free PETG (Straws) / Soft PVC (Charms) / Food-Grade Silicone (Covers)",
+        "moq": "200 pcs",
+        "price_usd": "$0.10",
+        "lead_time": "2-5 days sample, 7-15 days bulk"
+      },
+      {
+        "sku": "ZB-0024",
+        "name": "Direct Manufacturer Monster Truck Off-Road Rally Adventure Spiral Crazy Loop Reusable PETG Petg Party Straws - Food Contact Safe Certified",
+        "category": "spiral-drinking-straws",
+        "material": "Food-Grade BPA-Free PETG (Straws) / Soft PVC (Charms) / Food-Grade Silicone (Covers)",
+        "moq": "200 pcs",
+        "price_usd": "$0.10",
+        "lead_time": "2-5 days sample, 7-15 days bulk"
+      },
+      {
+        "sku": "ZB-0025",
+        "name": "Factory Direct OEM Spiral Crazy Loop Reusable PETG Drinkware Tumbler Straw Accessory Party Cup Decorations - FOB Xiamen Rapid Dispatch",
+        "category": "cartoon-pvc-straw-charms",
+        "material": "Food-Grade BPA-Free PETG (Straws) / Soft PVC (Charms) / Food-Grade Silicone (Covers)",
+        "moq": "200 pcs",
+        "price_usd": "$0.10",
+        "lead_time": "2-5 days sample, 7-15 days bulk"
+      },
+      {
+        "sku": "ZB-0026",
+        "name": "Wholesale Custom Monster Truck Off-Road Rally Adventure Spiral Crazy Loop Reusable PETG Reusable Spiral Straws - Low MOQ Trial OEM",
+        "category": "spiral-drinking-straws",
+        "material": "Food-Grade BPA-Free PETG (Straws) / Soft PVC (Charms) / Food-Grade Silicone (Covers)",
+        "moq": "200 pcs",
+        "price_usd": "$0.10",
+        "lead_time": "2-5 days sample, 7-15 days bulk"
+      },
+      {
+        "sku": "ZB-0027",
+        "name": "BPA-Free Food-Grade Spiral Crazy Loop Reusable PETG Drinkware Tumbler Straw Accessory Crazy Loop Straws - Party & Event Supplies",
+        "category": "spiral-drinking-straws",
+        "material": "Food-Grade BPA-Free PETG (Straws) / Soft PVC (Charms) / Food-Grade Silicone (Covers)",
+        "moq": "200 pcs",
+        "price_usd": "$0.10",
+        "lead_time": "2-5 days sample, 7-15 days bulk"
+      },
+      {
+        "sku": "ZB-0028",
+        "name": "Custom Logo Bulk Spiral Crazy Loop Reusable PETG Drinkware Tumbler Straw Accessory Soft Rubber Straw Attachments - Tumbler & Drinkware Gift",
+        "category": "cartoon-pvc-straw-charms",
+        "material": "Food-Grade BPA-Free PETG (Straws) / Soft PVC (Charms) / Food-Grade Silicone (Covers)",
+        "moq": "200 pcs",
+        "price_usd": "$0.10",
+        "lead_time": "2-5 days sample, 7-15 days bulk"
+      },
+      {
+        "sku": "ZB-0029",
+        "name": "Reusable Eco-Friendly Spiral Crazy Loop Reusable PETG Drinkware Tumbler Straw Accessory Cartoon Tumbler Charms - Custom Packaging Available",
+        "category": "cartoon-pvc-straw-charms",
+        "material": "Food-Grade BPA-Free PETG (Straws) / Soft PVC (Charms) / Food-Grade Silicone (Covers)",
+        "moq": "200 pcs",
+        "price_usd": "$0.10",
+        "lead_time": "2-5 days sample, 7-15 days bulk"
+      },
+      {
+        "sku": "ZB-0030",
+        "name": "Amazon Hot-Selling Spiral Crazy Loop Reusable PETG Drinkware Tumbler Straw Accessory Novelty Tumbler Straws - Food Contact Safe Certified",
+        "category": "spiral-drinking-straws",
+        "material": "Food-Grade BPA-Free PETG (Straws) / Soft PVC (Charms) / Food-Grade Silicone (Covers)",
+        "moq": "200 pcs",
+        "price_usd": "$0.10",
+        "lead_time": "2-5 days sample, 7-15 days bulk"
+      },
+      {
+        "sku": "ZB-0031",
+        "name": "Party Favor Bulk Fruit Drink & Juice Party Tumbler Drinkware Tumbler Straw Accessory Silicone Straw Covers - FOB Xiamen Rapid Dispatch",
+        "category": "silicone-straw-covers",
+        "material": "Food-Grade BPA-Free PETG (Straws) / Soft PVC (Charms) / Food-Grade Silicone (Covers)",
+        "moq": "100 pcs",
+        "price_usd": "$0.10",
+        "lead_time": "2-5 days sample, 7-15 days bulk"
+      },
+      {
+        "sku": "ZB-0032",
+        "name": "Direct Manufacturer Drinkware Tumbler Straw Accessory Straw Toppers For Stanley Cup - Low MOQ Trial OEM",
+        "category": "silicone-straw-covers",
+        "material": "Food-Grade BPA-Free PETG (Straws) / Soft PVC (Charms) / Food-Grade Silicone (Covers)",
+        "moq": "100 pcs",
+        "price_usd": "$0.10",
+        "lead_time": "2-5 days sample, 7-15 days bulk"
+      },
+      {
+        "sku": "ZB-0033",
+        "name": "Factory Direct OEM Novelty Cartoon Party Theme Dust Proof Straw Caps - Party & Event Supplies",
+        "category": "silicone-straw-covers",
+        "material": "Food-Grade BPA-Free PETG (Straws) / Soft PVC (Charms) / Food-Grade Silicone (Covers)",
+        "moq": "100 pcs",
+        "price_usd": "$0.10",
+        "lead_time": "2-5 days sample, 7-15 days bulk"
+      },
+      {
+        "sku": "ZB-0034",
+        "name": "Wholesale Custom Drinkware Tumbler Straw Accessory 10Mm Straw Plugs - Tumbler & Drinkware Gift",
+        "category": "silicone-straw-covers",
+        "material": "Food-Grade BPA-Free PETG (Straws) / Soft PVC (Charms) / Food-Grade Silicone (Covers)",
+        "moq": "100 pcs",
+        "price_usd": "$0.10",
+        "lead_time": "2-5 days sample, 7-15 days bulk"
+      },
+      {
+        "sku": "ZB-0035",
+        "name": "BPA-Free Food-Grade Fruit Drink & Juice Party Tumbler Drinkware Tumbler Straw Accessory Silicone Tumbler Accessories - Custom Packaging Available",
+        "category": "silicone-straw-covers",
+        "material": "Food-Grade BPA-Free PETG (Straws) / Soft PVC (Charms) / Food-Grade Silicone (Covers)",
+        "moq": "100 pcs",
+        "price_usd": "$0.10",
+        "lead_time": "2-5 days sample, 7-15 days bulk"
+      },
+      {
+        "sku": "ZB-0036",
+        "name": "Custom Logo Bulk Romantic Valentine Love Heart & Teddy Fruit Drink & Juice Party Tumbler Silicone Straw Covers - Food Contact Safe Certified",
+        "category": "silicone-straw-covers",
+        "material": "Food-Grade BPA-Free PETG (Straws) / Soft PVC (Charms) / Food-Grade Silicone (Covers)",
+        "moq": "100 pcs",
+        "price_usd": "$0.10",
+        "lead_time": "2-5 days sample, 7-15 days bulk"
+      },
+      {
+        "sku": "ZB-0037",
+        "name": "Reusable Eco-Friendly Hospital Medical Healthcare Care Theme Fruit Drink & Juice Party Tumbler Straw Toppers For Stanley Cup - FOB Xiamen Rapid Dispatch",
+        "category": "silicone-straw-covers",
+        "material": "Food-Grade BPA-Free PETG (Straws) / Soft PVC (Charms) / Food-Grade Silicone (Covers)",
+        "moq": "100 pcs",
+        "price_usd": "$0.09",
+        "lead_time": "2-5 days sample, 7-15 days bulk"
+      },
+      {
+        "sku": "ZB-0038",
+        "name": "Amazon Hot-Selling Fruit Drink & Juice Party Tumbler Drinkware Tumbler Straw Accessory Dust Proof Straw Caps - Low MOQ Trial OEM",
+        "category": "silicone-straw-covers",
+        "material": "Food-Grade BPA-Free PETG (Straws) / Soft PVC (Charms) / Food-Grade Silicone (Covers)",
+        "moq": "100 pcs",
+        "price_usd": "$0.10",
+        "lead_time": "2-5 days sample, 7-15 days bulk"
+      },
+      {
+        "sku": "ZB-0039",
+        "name": "Party Favor Bulk Fruit Drink & Juice Party Tumbler Drinkware Tumbler Straw Accessory 10Mm Straw Plugs - Party & Event Supplies",
+        "category": "silicone-straw-covers",
+        "material": "Food-Grade BPA-Free PETG (Straws) / Soft PVC (Charms) / Food-Grade Silicone (Covers)",
+        "moq": "100 pcs",
+        "price_usd": "$0.09",
+        "lead_time": "2-5 days sample, 7-15 days bulk"
+      },
+      {
+        "sku": "ZB-0040",
+        "name": "Direct Manufacturer Gaming Controller Video Game Console Fruit Drink & Juice Party Tumbler Silicone Tumbler Accessories - Tumbler & Drinkware Gift",
+        "category": "silicone-straw-covers",
+        "material": "Food-Grade BPA-Free PETG (Straws) / Soft PVC (Charms) / Food-Grade Silicone (Covers)",
+        "moq": "100 pcs",
+        "price_usd": "$0.09",
+        "lead_time": "2-5 days sample, 7-15 days bulk"
+      },
+      {
+        "sku": "ZB-0041",
+        "name": "Factory Direct OEM Fruit Drink & Juice Party Tumbler Drinkware Tumbler Straw Accessory Silicone Straw Covers - Custom Packaging Available",
+        "category": "silicone-straw-covers",
+        "material": "Food-Grade BPA-Free PETG (Straws) / Soft PVC (Charms) / Food-Grade Silicone (Covers)",
+        "moq": "100 pcs",
+        "price_usd": "$0.10",
+        "lead_time": "2-5 days sample, 7-15 days bulk"
+      },
+      {
+        "sku": "ZB-0042",
+        "name": "Wholesale Custom Fruit Drink & Juice Party Tumbler Drinkware Tumbler Straw Accessory Straw Toppers For Stanley Cup - Food Contact Safe Certified",
+        "category": "silicone-straw-covers",
+        "material": "Food-Grade BPA-Free PETG (Straws) / Soft PVC (Charms) / Food-Grade Silicone (Covers)",
+        "moq": "100 pcs",
+        "price_usd": "$0.10",
+        "lead_time": "2-5 days sample, 7-15 days bulk"
+      },
+      {
+        "sku": "ZB-0043",
+        "name": "BPA-Free Food-Grade Drinkware Tumbler Straw Accessory Dust Proof Straw Caps - FOB Xiamen Rapid Dispatch",
+        "category": "silicone-straw-covers",
+        "material": "Food-Grade BPA-Free PETG (Straws) / Soft PVC (Charms) / Food-Grade Silicone (Covers)",
+        "moq": "100 pcs",
+        "price_usd": "$0.09",
+        "lead_time": "2-5 days sample, 7-15 days bulk"
+      },
+      {
+        "sku": "ZB-0044",
+        "name": "Custom Logo Bulk Festive Christmas Santa & Snowman Fruit Drink & Juice Party Tumbler 10Mm Straw Plugs - Low MOQ Trial OEM",
+        "category": "silicone-straw-covers",
+        "material": "Food-Grade BPA-Free PETG (Straws) / Soft PVC (Charms) / Food-Grade Silicone (Covers)",
+        "moq": "100 pcs",
+        "price_usd": "$0.10",
+        "lead_time": "2-5 days sample, 7-15 days bulk"
+      },
+      {
+        "sku": "ZB-0045",
+        "name": "Reusable Eco-Friendly Drinkware Tumbler Straw Accessory Silicone Tumbler Accessories - Party & Event Supplies",
+        "category": "silicone-straw-covers",
+        "material": "Food-Grade BPA-Free PETG (Straws) / Soft PVC (Charms) / Food-Grade Silicone (Covers)",
+        "moq": "100 pcs",
+        "price_usd": "$0.08",
+        "lead_time": "2-5 days sample, 7-15 days bulk"
+      },
+      {
+        "sku": "ZB-0046",
+        "name": "Amazon Hot-Selling Gaming Controller Video Game Console Super Plumber Adventure Game Silicone Straw Covers - Tumbler & Drinkware Gift",
+        "category": "silicone-straw-covers",
+        "material": "Food-Grade BPA-Free PETG (Straws) / Soft PVC (Charms) / Food-Grade Silicone (Covers)",
+        "moq": "100 pcs",
+        "price_usd": "$0.10",
+        "lead_time": "2-5 days sample, 7-15 days bulk"
+      },
+      {
+        "sku": "ZB-0047",
+        "name": "Party Favor Bulk Drinkware Tumbler Straw Accessory Straw Toppers For Stanley Cup - Custom Packaging Available",
+        "category": "silicone-straw-covers",
+        "material": "Food-Grade BPA-Free PETG (Straws) / Soft PVC (Charms) / Food-Grade Silicone (Covers)",
+        "moq": "100 pcs",
+        "price_usd": "$0.09",
+        "lead_time": "2-5 days sample, 7-15 days bulk"
+      },
+      {
+        "sku": "ZB-0048",
+        "name": "Direct Manufacturer Baseball Sports Match Helmet & Glove Drinkware Tumbler Straw Accessory Dust Proof Straw Caps - Food Contact Safe Certified",
+        "category": "silicone-straw-covers",
+        "material": "Food-Grade BPA-Free PETG (Straws) / Soft PVC (Charms) / Food-Grade Silicone (Covers)",
+        "moq": "100 pcs",
+        "price_usd": "$0.09",
+        "lead_time": "2-5 days sample, 7-15 days bulk"
+      },
+      {
+        "sku": "ZB-0049",
+        "name": "Factory Direct OEM Drinkware Tumbler Straw Accessory 10Mm Straw Plugs - FOB Xiamen Rapid Dispatch",
+        "category": "silicone-straw-covers",
+        "material": "Food-Grade BPA-Free PETG (Straws) / Soft PVC (Charms) / Food-Grade Silicone (Covers)",
+        "moq": "100 pcs",
+        "price_usd": "$0.09",
+        "lead_time": "2-5 days sample, 7-15 days bulk"
+      },
+      {
+        "sku": "ZB-0050",
+        "name": "Wholesale Custom Drinkware Tumbler Straw Accessory Silicone Tumbler Accessories - Low MOQ Trial OEM",
+        "category": "silicone-straw-covers",
+        "material": "Food-Grade BPA-Free PETG (Straws) / Soft PVC (Charms) / Food-Grade Silicone (Covers)",
+        "moq": "100 pcs",
+        "price_usd": "$0.09",
+        "lead_time": "2-5 days sample, 7-15 days bulk"
+      },
+      {
+        "sku": "ZB-0051",
+        "name": "BPA-Free Food-Grade Drinkware Tumbler Straw Accessory Silicone Straw Covers - Party & Event Supplies",
+        "category": "silicone-straw-covers",
+        "material": "Food-Grade BPA-Free PETG (Straws) / Soft PVC (Charms) / Food-Grade Silicone (Covers)",
+        "moq": "100 pcs",
+        "price_usd": "$0.09",
+        "lead_time": "2-5 days sample, 7-15 days bulk"
+      },
+      {
+        "sku": "ZB-0052",
+        "name": "Custom Logo Bulk Soccer Football Sports Champion Drinkware Tumbler Straw Accessory Straw Toppers For Stanley Cup - Tumbler & Drinkware Gift",
+        "category": "silicone-straw-covers",
+        "material": "Food-Grade BPA-Free PETG (Straws) / Soft PVC (Charms) / Food-Grade Silicone (Covers)",
+        "moq": "100 pcs",
+        "price_usd": "$0.09",
+        "lead_time": "2-5 days sample, 7-15 days bulk"
+      },
+      {
+        "sku": "ZB-0053",
+        "name": "Reusable Eco-Friendly Drinkware Tumbler Straw Accessory Dust Proof Straw Caps - Custom Packaging Available",
+        "category": "silicone-straw-covers",
+        "material": "Food-Grade BPA-Free PETG (Straws) / Soft PVC (Charms) / Food-Grade Silicone (Covers)",
+        "moq": "100 pcs",
+        "price_usd": "$0.09",
+        "lead_time": "2-5 days sample, 7-15 days bulk"
+      },
+      {
+        "sku": "ZB-0054",
+        "name": "Amazon Hot-Selling Drinkware Tumbler Straw Accessory 10Mm Straw Plugs - Food Contact Safe Certified",
+        "category": "silicone-straw-covers",
+        "material": "Food-Grade BPA-Free PETG (Straws) / Soft PVC (Charms) / Food-Grade Silicone (Covers)",
+        "moq": "100 pcs",
+        "price_usd": "$0.09",
+        "lead_time": "2-5 days sample, 7-15 days bulk"
+      },
+      {
+        "sku": "ZB-0055",
+        "name": "Party Favor Bulk Drinkware Tumbler Straw Accessory Silicone Tumbler Accessories - FOB Xiamen Rapid Dispatch",
+        "category": "silicone-straw-covers",
+        "material": "Food-Grade BPA-Free PETG (Straws) / Soft PVC (Charms) / Food-Grade Silicone (Covers)",
+        "moq": "100 pcs",
+        "price_usd": "$0.09",
+        "lead_time": "2-5 days sample, 7-15 days bulk"
+      },
+      {
+        "sku": "ZB-0056",
+        "name": "Direct Manufacturer Drinkware Tumbler Straw Accessory Silicone Straw Covers - Low MOQ Trial OEM",
+        "category": "silicone-straw-covers",
+        "material": "Food-Grade BPA-Free PETG (Straws) / Soft PVC (Charms) / Food-Grade Silicone (Covers)",
+        "moq": "100 pcs",
+        "price_usd": "$0.10",
+        "lead_time": "2-5 days sample, 7-15 days bulk"
+      },
+      {
+        "sku": "ZB-0057",
+        "name": "Factory Direct OEM Soccer Football Sports Champion Drinkware Tumbler Straw Accessory Straw Toppers For Stanley Cup - Party & Event Supplies",
+        "category": "silicone-straw-covers",
+        "material": "Food-Grade BPA-Free PETG (Straws) / Soft PVC (Charms) / Food-Grade Silicone (Covers)",
+        "moq": "100 pcs",
+        "price_usd": "$0.09",
+        "lead_time": "2-5 days sample, 7-15 days bulk"
+      },
+      {
+        "sku": "ZB-0058",
+        "name": "Wholesale Custom Drinkware Tumbler Straw Accessory Dust Proof Straw Caps - Tumbler & Drinkware Gift",
+        "category": "silicone-straw-covers",
+        "material": "Food-Grade BPA-Free PETG (Straws) / Soft PVC (Charms) / Food-Grade Silicone (Covers)",
+        "moq": "100 pcs",
+        "price_usd": "$0.09",
+        "lead_time": "2-5 days sample, 7-15 days bulk"
+      },
+      {
+        "sku": "ZB-0059",
+        "name": "BPA-Free Food-Grade Drinkware Tumbler Straw Accessory 10Mm Straw Plugs - Custom Packaging Available",
+        "category": "silicone-straw-covers",
+        "material": "Food-Grade BPA-Free PETG (Straws) / Soft PVC (Charms) / Food-Grade Silicone (Covers)",
+        "moq": "100 pcs",
+        "price_usd": "$0.09",
+        "lead_time": "2-5 days sample, 7-15 days bulk"
+      },
+      {
+        "sku": "ZB-0060",
+        "name": "Custom Logo Bulk Drinkware Tumbler Straw Accessory Silicone Tumbler Accessories - Food Contact Safe Certified",
+        "category": "silicone-straw-covers",
+        "material": "Food-Grade BPA-Free PETG (Straws) / Soft PVC (Charms) / Food-Grade Silicone (Covers)",
+        "moq": "100 pcs",
+        "price_usd": "$0.10",
+        "lead_time": "2-5 days sample, 7-15 days bulk"
+      },
+      {
+        "sku": "ZB-0061",
+        "name": "Reusable Eco-Friendly Backpack Clip-On Charm Keyring Party Favor Keychains - FOB Xiamen Rapid Dispatch",
+        "category": "party-keychains-favors",
+        "material": "Eco ABS / Soft Rubber / 0.5mm Gel Ink",
+        "moq": "100 pcs",
+        "price_usd": "$0.09",
+        "lead_time": "2-5 days sample, 7-15 days bulk"
+      },
+      {
+        "sku": "ZB-0062",
+        "name": "Amazon Hot-Selling Trendy 67 Meme Number Novelty Backpack Clip-On Charm Keyring Cartoon Bag Charms - Low MOQ Trial OEM",
+        "category": "party-keychains-favors",
+        "material": "Eco ABS / Soft Rubber / 0.5mm Gel Ink",
+        "moq": "100 pcs",
+        "price_usd": "$0.08",
+        "lead_time": "2-5 days sample, 7-15 days bulk"
+      },
+      {
+        "sku": "ZB-0063",
+        "name": "Party Favor Bulk Futuristic Robot Tech Character Backpack Clip-On Charm Keyring Soft Pvc Key Rings - Party & Event Supplies",
+        "category": "party-keychains-favors",
+        "material": "Eco ABS / Soft Rubber / 0.5mm Gel Ink",
+        "moq": "100 pcs",
+        "price_usd": "$0.08",
+        "lead_time": "2-5 days sample, 7-15 days bulk"
+      },
+      {
+        "sku": "ZB-0064",
+        "name": "Direct Manufacturer Backpack Clip-On Charm Keyring Birthday Goodie Bag Fillers - Tumbler & Drinkware Gift",
+        "category": "party-keychains-favors",
+        "material": "Eco ABS / Soft Rubber / 0.5mm Gel Ink",
+        "moq": "100 pcs",
+        "price_usd": "$0.08",
+        "lead_time": "2-5 days sample, 7-15 days bulk"
+      },
+      {
+        "sku": "ZB-0065",
+        "name": "Factory Direct OEM Backpack Clip-On Charm Keyring Promotional Novelty Keychains - Custom Packaging Available",
+        "category": "party-keychains-favors",
+        "material": "Eco ABS / Soft Rubber / 0.5mm Gel Ink",
+        "moq": "100 pcs",
+        "price_usd": "$0.08",
+        "lead_time": "2-5 days sample, 7-15 days bulk"
+      },
+      {
+        "sku": "ZB-0066",
+        "name": "Wholesale Custom Monster Truck Off-Road Rally Adventure Backpack Clip-On Charm Keyring Party Favor Keychains - Food Contact Safe Certified",
+        "category": "party-keychains-favors",
+        "material": "Eco ABS / Soft Rubber / 0.5mm Gel Ink",
+        "moq": "100 pcs",
+        "price_usd": "$0.08",
+        "lead_time": "2-5 days sample, 7-15 days bulk"
+      },
+      {
+        "sku": "ZB-0067",
+        "name": "BPA-Free Food-Grade Backpack Clip-On Charm Keyring Cartoon Bag Charms - FOB Xiamen Rapid Dispatch",
+        "category": "party-keychains-favors",
+        "material": "Eco ABS / Soft Rubber / 0.5mm Gel Ink",
+        "moq": "100 pcs",
+        "price_usd": "$0.08",
+        "lead_time": "2-5 days sample, 7-15 days bulk"
+      },
+      {
+        "sku": "ZB-0068",
+        "name": "Custom Logo Bulk Monster Truck Off-Road Rally Adventure Backpack Clip-On Charm Keyring Soft Pvc Key Rings - Low MOQ Trial OEM",
+        "category": "party-keychains-favors",
+        "material": "Eco ABS / Soft Rubber / 0.5mm Gel Ink",
+        "moq": "100 pcs",
+        "price_usd": "$0.08",
+        "lead_time": "2-5 days sample, 7-15 days bulk"
+      },
+      {
+        "sku": "ZB-0069",
+        "name": "Reusable Eco-Friendly Backpack Clip-On Charm Keyring Birthday Goodie Bag Fillers - Party & Event Supplies",
+        "category": "party-keychains-favors",
+        "material": "Eco ABS / Soft Rubber / 0.5mm Gel Ink",
+        "moq": "100 pcs",
+        "price_usd": "$0.08",
+        "lead_time": "2-5 days sample, 7-15 days bulk"
+      },
+      {
+        "sku": "ZB-0070",
+        "name": "Amazon Hot-Selling Monster Truck Off-Road Rally Adventure Backpack Clip-On Charm Keyring Promotional Novelty Keychains - Tumbler & Drinkware Gift",
+        "category": "party-keychains-favors",
+        "material": "Eco ABS / Soft Rubber / 0.5mm Gel Ink",
+        "moq": "100 pcs",
+        "price_usd": "$0.08",
+        "lead_time": "2-5 days sample, 7-15 days bulk"
+      },
+      {
+        "sku": "ZB-0071",
+        "name": "Party Favor Bulk Backpack Clip-On Charm Keyring Party Favor Keychains - Custom Packaging Available",
+        "category": "party-keychains-favors",
+        "material": "Eco ABS / Soft Rubber / 0.5mm Gel Ink",
+        "moq": "100 pcs",
+        "price_usd": "$0.08",
+        "lead_time": "2-5 days sample, 7-15 days bulk"
+      },
+      {
+        "sku": "ZB-0072",
+        "name": "Direct Manufacturer Backpack Clip-On Charm Keyring Cartoon Bag Charms - Food Contact Safe Certified",
+        "category": "party-keychains-favors",
+        "material": "Eco ABS / Soft Rubber / 0.5mm Gel Ink",
+        "moq": "100 pcs",
+        "price_usd": "$0.08",
+        "lead_time": "2-5 days sample, 7-15 days bulk"
+      },
+      {
+        "sku": "ZB-0073",
+        "name": "Factory Direct OEM American Football Gridiron Rugby Backpack Clip-On Charm Keyring Soft Pvc Key Rings - FOB Xiamen Rapid Dispatch",
+        "category": "party-keychains-favors",
+        "material": "Eco ABS / Soft Rubber / 0.5mm Gel Ink",
+        "moq": "100 pcs",
+        "price_usd": "$0.08",
+        "lead_time": "2-5 days sample, 7-15 days bulk"
+      },
+      {
+        "sku": "ZB-0074",
+        "name": "Wholesale Custom Backpack Clip-On Charm Keyring Birthday Goodie Bag Fillers - Low MOQ Trial OEM",
+        "category": "party-keychains-favors",
+        "material": "Eco ABS / Soft Rubber / 0.5mm Gel Ink",
+        "moq": "100 pcs",
+        "price_usd": "$0.08",
+        "lead_time": "2-5 days sample, 7-15 days bulk"
+      },
+      {
+        "sku": "ZB-0075",
+        "name": "BPA-Free Food-Grade Baseball Sports Match Helmet & Glove Backpack Clip-On Charm Keyring Promotional Novelty Keychains - Party & Event Supplies",
+        "category": "party-keychains-favors",
+        "material": "Eco ABS / Soft Rubber / 0.5mm Gel Ink",
+        "moq": "100 pcs",
+        "price_usd": "$0.08",
+        "lead_time": "2-5 days sample, 7-15 days bulk"
+      },
+      {
+        "sku": "ZB-0076",
+        "name": "Custom Logo Bulk Backpack Clip-On Charm Keyring Party Favor Keychains - Tumbler & Drinkware Gift",
+        "category": "party-keychains-favors",
+        "material": "Eco ABS / Soft Rubber / 0.5mm Gel Ink",
+        "moq": "100 pcs",
+        "price_usd": "$0.08",
+        "lead_time": "2-5 days sample, 7-15 days bulk"
+      },
+      {
+        "sku": "ZB-0077",
+        "name": "Reusable Eco-Friendly Backpack Clip-On Charm Keyring Cartoon Bag Charms - Custom Packaging Available",
+        "category": "party-keychains-favors",
+        "material": "Eco ABS / Soft Rubber / 0.5mm Gel Ink",
+        "moq": "100 pcs",
+        "price_usd": "$0.08",
+        "lead_time": "2-5 days sample, 7-15 days bulk"
+      },
+      {
+        "sku": "ZB-0078",
+        "name": "Amazon Hot-Selling Backpack Clip-On Charm Keyring Soft Pvc Key Rings - Food Contact Safe Certified",
+        "category": "party-keychains-favors",
+        "material": "Eco ABS / Soft Rubber / 0.5mm Gel Ink",
+        "moq": "100 pcs",
+        "price_usd": "$0.08",
+        "lead_time": "2-5 days sample, 7-15 days bulk"
+      },
+      {
+        "sku": "ZB-0079",
+        "name": "Party Favor Bulk Backpack Clip-On Charm Keyring Birthday Goodie Bag Fillers - FOB Xiamen Rapid Dispatch",
+        "category": "party-keychains-favors",
+        "material": "Eco ABS / Soft Rubber / 0.5mm Gel Ink",
+        "moq": "100 pcs",
+        "price_usd": "$0.08",
+        "lead_time": "2-5 days sample, 7-15 days bulk"
+      },
+      {
+        "sku": "ZB-0080",
+        "name": "Direct Manufacturer Backpack Clip-On Charm Keyring Promotional Novelty Keychains - Low MOQ Trial OEM",
+        "category": "party-keychains-favors",
+        "material": "Eco ABS / Soft Rubber / 0.5mm Gel Ink",
+        "moq": "100 pcs",
+        "price_usd": "$0.08",
+        "lead_time": "2-5 days sample, 7-15 days bulk"
+      },
+      {
+        "sku": "ZB-0081",
+        "name": "Factory Direct OEM Backpack Clip-On Charm Keyring Party Favor Keychains - Party & Event Supplies",
+        "category": "party-keychains-favors",
+        "material": "Eco ABS / Soft Rubber / 0.5mm Gel Ink",
+        "moq": "100 pcs",
+        "price_usd": "$0.08",
+        "lead_time": "2-5 days sample, 7-15 days bulk"
+      },
+      {
+        "sku": "ZB-0082",
+        "name": "Wholesale Custom Backpack Clip-On Charm Keyring Cartoon Bag Charms - Tumbler & Drinkware Gift",
+        "category": "party-keychains-favors",
+        "material": "Eco ABS / Soft Rubber / 0.5mm Gel Ink",
+        "moq": "100 pcs",
+        "price_usd": "$0.08",
+        "lead_time": "2-5 days sample, 7-15 days bulk"
+      },
+      {
+        "sku": "ZB-0083",
+        "name": "BPA-Free Food-Grade Backpack Clip-On Charm Keyring Soft Pvc Key Rings - Custom Packaging Available",
+        "category": "party-keychains-favors",
+        "material": "Eco ABS / Soft Rubber / 0.5mm Gel Ink",
+        "moq": "100 pcs",
+        "price_usd": "$0.08",
+        "lead_time": "2-5 days sample, 7-15 days bulk"
+      },
+      {
+        "sku": "ZB-0084",
+        "name": "Custom Logo Bulk Outer Space Astronaut & Rocket Backpack Clip-On Charm Keyring Birthday Goodie Bag Fillers - Food Contact Safe Certified",
+        "category": "party-keychains-favors",
+        "material": "Eco ABS / Soft Rubber / 0.5mm Gel Ink",
+        "moq": "100 pcs",
+        "price_usd": "$0.08",
+        "lead_time": "2-5 days sample, 7-15 days bulk"
+      },
+      {
+        "sku": "ZB-0085",
+        "name": "Reusable Eco-Friendly Backpack Clip-On Charm Keyring Promotional Novelty Keychains - FOB Xiamen Rapid Dispatch",
+        "category": "party-keychains-favors",
+        "material": "Eco ABS / Soft Rubber / 0.5mm Gel Ink",
+        "moq": "100 pcs",
+        "price_usd": "$0.08",
+        "lead_time": "2-5 days sample, 7-15 days bulk"
+      },
+      {
+        "sku": "ZB-0086",
+        "name": "Amazon Hot-Selling Backpack Clip-On Charm Keyring Party Favor Keychains - Low MOQ Trial OEM",
+        "category": "party-keychains-favors",
+        "material": "Eco ABS / Soft Rubber / 0.5mm Gel Ink",
+        "moq": "100 pcs",
+        "price_usd": "$0.08",
+        "lead_time": "2-5 days sample, 7-15 days bulk"
+      },
+      {
+        "sku": "ZB-0087",
+        "name": "Party Favor Bulk Backpack Clip-On Charm Keyring Cartoon Bag Charms - Party & Event Supplies",
+        "category": "party-keychains-favors",
+        "material": "Eco ABS / Soft Rubber / 0.5mm Gel Ink",
+        "moq": "100 pcs",
+        "price_usd": "$0.08",
+        "lead_time": "2-5 days sample, 7-15 days bulk"
+      },
+      {
+        "sku": "ZB-0088",
+        "name": "Direct Manufacturer Backpack Clip-On Charm Keyring Soft Pvc Key Rings - Tumbler & Drinkware Gift",
+        "category": "party-keychains-favors",
+        "material": "Eco ABS / Soft Rubber / 0.5mm Gel Ink",
+        "moq": "100 pcs",
+        "price_usd": "$0.08",
+        "lead_time": "2-5 days sample, 7-15 days bulk"
+      },
+      {
+        "sku": "ZB-0089",
+        "name": "Factory Direct OEM Backpack Clip-On Charm Keyring Birthday Goodie Bag Fillers - Custom Packaging Available",
+        "category": "party-keychains-favors",
+        "material": "Eco ABS / Soft Rubber / 0.5mm Gel Ink",
+        "moq": "100 pcs",
+        "price_usd": "$0.08",
+        "lead_time": "2-5 days sample, 7-15 days bulk"
+      },
+      {
+        "sku": "ZB-0090",
+        "name": "Wholesale Custom Backpack Clip-On Charm Keyring Promotional Novelty Keychains - Food Contact Safe Certified",
+        "category": "party-keychains-favors",
+        "material": "Eco ABS / Soft Rubber / 0.5mm Gel Ink",
+        "moq": "100 pcs",
+        "price_usd": "$0.09",
+        "lead_time": "2-5 days sample, 7-15 days bulk"
+      },
+      {
+        "sku": "ZB-0091",
+        "name": "BPA-Free Food-Grade Trendy 67 Meme Number Novelty Novelty Retractable Gel Pens - FOB Xiamen Rapid Dispatch",
+        "category": "novelty-retractable-gel-pens",
+        "material": "Eco ABS / Soft Rubber / 0.5mm Gel Ink",
+        "moq": "100 pcs",
+        "price_usd": "$0.09",
+        "lead_time": "2-5 days sample, 7-15 days bulk"
+      },
+      {
+        "sku": "ZB-0092",
+        "name": "Custom Logo Bulk Novelty Cartoon Party Theme Cartoon Pens Wholesale - Low MOQ Trial OEM",
+        "category": "novelty-retractable-gel-pens",
+        "material": "Eco ABS / Soft Rubber / 0.5mm Gel Ink",
+        "moq": "100 pcs",
+        "price_usd": "$0.08",
+        "lead_time": "2-5 days sample, 7-15 days bulk"
+      },
+      {
+        "sku": "ZB-0093",
+        "name": "Reusable Eco-Friendly Novelty Cartoon Party Theme 0.5Mm Quick Dry Gel Ink Pens - Party & Event Supplies",
+        "category": "novelty-retractable-gel-pens",
+        "material": "Eco ABS / Soft Rubber / 0.5mm Gel Ink",
+        "moq": "100 pcs",
+        "price_usd": "$0.08",
+        "lead_time": "2-5 days sample, 7-15 days bulk"
+      },
+      {
+        "sku": "ZB-0094",
+        "name": "Amazon Hot-Selling Novelty Cartoon Party Theme Cute School Stationery Gifts - Tumbler & Drinkware Gift",
+        "category": "novelty-retractable-gel-pens",
+        "material": "Eco ABS / Soft Rubber / 0.5mm Gel Ink",
+        "moq": "100 pcs",
+        "price_usd": "$0.08",
+        "lead_time": "2-5 days sample, 7-15 days bulk"
+      },
+      {
+        "sku": "ZB-0095",
+        "name": "Party Favor Bulk Novelty Cartoon Party Theme Office Rollerball Pens - Custom Packaging Available",
+        "category": "novelty-retractable-gel-pens",
+        "material": "Eco ABS / Soft Rubber / 0.5mm Gel Ink",
+        "moq": "100 pcs",
+        "price_usd": "$0.08",
+        "lead_time": "2-5 days sample, 7-15 days bulk"
+      },
+      {
+        "sku": "ZB-0096",
+        "name": "Direct Manufacturer Novelty Cartoon Party Theme Novelty Retractable Gel Pens - Food Contact Safe Certified",
+        "category": "novelty-retractable-gel-pens",
+        "material": "Eco ABS / Soft Rubber / 0.5mm Gel Ink",
+        "moq": "100 pcs",
+        "price_usd": "$0.08",
+        "lead_time": "2-5 days sample, 7-15 days bulk"
+      },
+      {
+        "sku": "ZB-0097",
+        "name": "Factory Direct OEM Novelty Cartoon Party Theme Cartoon Pens Wholesale - FOB Xiamen Rapid Dispatch",
+        "category": "novelty-retractable-gel-pens",
+        "material": "Eco ABS / Soft Rubber / 0.5mm Gel Ink",
+        "moq": "100 pcs",
+        "price_usd": "$0.08",
+        "lead_time": "2-5 days sample, 7-15 days bulk"
+      },
+      {
+        "sku": "ZB-0098",
+        "name": "Wholesale Custom American Football Gridiron Rugby 0.5Mm Quick Dry Gel Ink Pens - Low MOQ Trial OEM",
+        "category": "novelty-retractable-gel-pens",
+        "material": "Eco ABS / Soft Rubber / 0.5mm Gel Ink",
+        "moq": "100 pcs",
+        "price_usd": "$0.08",
+        "lead_time": "2-5 days sample, 7-15 days bulk"
+      },
+      {
+        "sku": "ZB-0099",
+        "name": "BPA-Free Food-Grade Soccer Football Sports Champion Cute School Stationery Gifts - Party & Event Supplies",
+        "category": "novelty-retractable-gel-pens",
+        "material": "Eco ABS / Soft Rubber / 0.5mm Gel Ink",
+        "moq": "100 pcs",
+        "price_usd": "$0.09",
+        "lead_time": "2-5 days sample, 7-15 days bulk"
+      },
+      {
+        "sku": "ZB-0100",
+        "name": "Custom Logo Bulk Pixel Craft Block Gaming Theme Office Rollerball Pens - Tumbler & Drinkware Gift",
+        "category": "novelty-retractable-gel-pens",
+        "material": "Eco ABS / Soft Rubber / 0.5mm Gel Ink",
+        "moq": "100 pcs",
+        "price_usd": "$0.08",
+        "lead_time": "2-5 days sample, 7-15 days bulk"
+      },
+      {
+        "sku": "ZB-0101",
+        "name": "Reusable Eco-Friendly Novelty Cartoon Party Theme Novelty Retractable Gel Pens - Custom Packaging Available",
+        "category": "novelty-retractable-gel-pens",
+        "material": "Eco ABS / Soft Rubber / 0.5mm Gel Ink",
+        "moq": "100 pcs",
+        "price_usd": "$0.09",
+        "lead_time": "2-5 days sample, 7-15 days bulk"
+      },
+      {
+        "sku": "ZB-0102",
+        "name": "Amazon Hot-Selling Super Plumber Adventure Game Cartoon Pens Wholesale - Food Contact Safe Certified",
+        "category": "novelty-retractable-gel-pens",
+        "material": "Eco ABS / Soft Rubber / 0.5mm Gel Ink",
+        "moq": "100 pcs",
+        "price_usd": "$0.09",
+        "lead_time": "2-5 days sample, 7-15 days bulk"
+      },
+      {
+        "sku": "ZB-0103",
+        "name": "Party Favor Bulk Sunny Summer Beach & Ocean Holiday 0.5Mm Quick Dry Gel Ink Pens - FOB Xiamen Rapid Dispatch",
+        "category": "novelty-retractable-gel-pens",
+        "material": "Eco ABS / Soft Rubber / 0.5mm Gel Ink",
+        "moq": "100 pcs",
+        "price_usd": "$0.09",
+        "lead_time": "2-5 days sample, 7-15 days bulk"
+      },
+      {
+        "sku": "ZB-0104",
+        "name": "Direct Manufacturer Novelty Cartoon Party Theme Cute School Stationery Gifts - Low MOQ Trial OEM",
+        "category": "novelty-retractable-gel-pens",
+        "material": "Eco ABS / Soft Rubber / 0.5mm Gel Ink",
+        "moq": "100 pcs",
+        "price_usd": "$0.08",
+        "lead_time": "2-5 days sample, 7-15 days bulk"
+      },
+      {
+        "sku": "ZB-0105",
+        "name": "Factory Direct OEM Novelty Cartoon Party Theme Office Rollerball Pens - Party & Event Supplies",
+        "category": "novelty-retractable-gel-pens",
+        "material": "Eco ABS / Soft Rubber / 0.5mm Gel Ink",
+        "moq": "100 pcs",
+        "price_usd": "$0.08",
+        "lead_time": "2-5 days sample, 7-15 days bulk"
+      },
+      {
+        "sku": "ZB-0106",
+        "name": "Wholesale Custom Sunny Summer Beach & Ocean Holiday Novelty Retractable Gel Pens - Tumbler & Drinkware Gift",
+        "category": "novelty-retractable-gel-pens",
+        "material": "Eco ABS / Soft Rubber / 0.5mm Gel Ink",
+        "moq": "100 pcs",
+        "price_usd": "$0.08",
+        "lead_time": "2-5 days sample, 7-15 days bulk"
+      },
+      {
+        "sku": "ZB-0107",
+        "name": "BPA-Free Food-Grade Festive Christmas Santa & Snowman Cartoon Pens Wholesale - Custom Packaging Available",
+        "category": "novelty-retractable-gel-pens",
+        "material": "Eco ABS / Soft Rubber / 0.5mm Gel Ink",
+        "moq": "100 pcs",
+        "price_usd": "$0.08",
+        "lead_time": "2-5 days sample, 7-15 days bulk"
+      },
+      {
+        "sku": "ZB-0108",
+        "name": "Custom Logo Bulk Super Plumber Adventure Game 0.5Mm Quick Dry Gel Ink Pens - Food Contact Safe Certified",
+        "category": "novelty-retractable-gel-pens",
+        "material": "Eco ABS / Soft Rubber / 0.5mm Gel Ink",
+        "moq": "100 pcs",
+        "price_usd": "$0.09",
+        "lead_time": "2-5 days sample, 7-15 days bulk"
+      },
+      {
+        "sku": "ZB-0109",
+        "name": "Reusable Eco-Friendly Gaming Controller Video Game Console Spiral Crazy Loop Reusable PETG Petg Party Straws - FOB Xiamen Rapid Dispatch",
+        "category": "spiral-drinking-straws",
+        "material": "Food-Grade BPA-Free PETG (Straws) / Soft PVC (Charms) / Food-Grade Silicone (Covers)",
+        "moq": "200 pcs",
+        "price_usd": "$0.10",
+        "lead_time": "2-5 days sample, 7-15 days bulk"
+      },
+      {
+        "sku": "ZB-0110",
+        "name": "Amazon Hot-Selling Cute Cat & Fish Retractable Office Rollerball Pens - Low MOQ Trial OEM",
+        "category": "novelty-retractable-gel-pens",
+        "material": "Eco ABS / Soft Rubber / 0.5mm Gel Ink",
+        "moq": "100 pcs",
+        "price_usd": "$0.10",
+        "lead_time": "2-5 days sample, 7-15 days bulk"
+      },
+      {
+        "sku": "ZB-0111",
+        "name": "Party Favor Bulk Fresh Vegetable Garden Farm Theme Novelty Retractable Gel Pens - Party & Event Supplies",
+        "category": "novelty-retractable-gel-pens",
+        "material": "Eco ABS / Soft Rubber / 0.5mm Gel Ink",
+        "moq": "100 pcs",
+        "price_usd": "$0.10",
+        "lead_time": "2-5 days sample, 7-15 days bulk"
+      },
+      {
+        "sku": "ZB-0112",
+        "name": "Direct Manufacturer Festive Christmas Santa & Snowman Retractable Eraser School Correction Cartoon Pens Wholesale - Tumbler & Drinkware Gift",
+        "category": "novelty-retractable-gel-pens",
+        "material": "Eco ABS / Soft Rubber / 0.5mm Gel Ink",
+        "moq": "100 pcs",
+        "price_usd": "$0.10",
+        "lead_time": "2-5 days sample, 7-15 days bulk"
+      },
+      {
+        "sku": "ZB-0113",
+        "name": "Factory Direct OEM Soccer Football Sports Champion 0.5Mm Quick Dry Gel Ink Pens - Custom Packaging Available",
+        "category": "novelty-retractable-gel-pens",
+        "material": "Eco ABS / Soft Rubber / 0.5mm Gel Ink",
+        "moq": "100 pcs",
+        "price_usd": "$0.10",
+        "lead_time": "2-5 days sample, 7-15 days bulk"
+      },
+      {
+        "sku": "ZB-0114",
+        "name": "Wholesale Custom Spring Blossom Floral Pastel Garden Cute School Stationery Gifts - Food Contact Safe Certified",
+        "category": "novelty-retractable-gel-pens",
+        "material": "Eco ABS / Soft Rubber / 0.5mm Gel Ink",
+        "moq": "100 pcs",
+        "price_usd": "$0.10",
+        "lead_time": "2-5 days sample, 7-15 days bulk"
+      },
+      {
+        "sku": "ZB-0115",
+        "name": "BPA-Free Food-Grade 3D Embossed Soft Rubber Ornament Office Rollerball Pens - FOB Xiamen Rapid Dispatch",
+        "category": "novelty-retractable-gel-pens",
+        "material": "Eco ABS / Soft Rubber / 0.5mm Gel Ink",
+        "moq": "100 pcs",
+        "price_usd": "$0.10",
+        "lead_time": "2-5 days sample, 7-15 days bulk"
+      },
+      {
+        "sku": "ZB-0116",
+        "name": "Custom Logo Bulk Romantic Valentine Love Heart & Teddy Cute Bear Lovely Heart Novelty Retractable Gel Pens - Low MOQ Trial OEM",
+        "category": "novelty-retractable-gel-pens",
+        "material": "Eco ABS / Soft Rubber / 0.5mm Gel Ink",
+        "moq": "100 pcs",
+        "price_usd": "$0.10",
+        "lead_time": "2-5 days sample, 7-15 days bulk"
+      },
+      {
+        "sku": "ZB-0117",
+        "name": "Reusable Eco-Friendly Hospital Medical Healthcare Care Theme 3D Embossed Soft Rubber Ornament Cartoon Pens Wholesale - Party & Event Supplies",
+        "category": "novelty-retractable-gel-pens",
+        "material": "Eco ABS / Soft Rubber / 0.5mm Gel Ink",
+        "moq": "100 pcs",
+        "price_usd": "$0.10",
+        "lead_time": "2-5 days sample, 7-15 days bulk"
+      },
+      {
+        "sku": "ZB-0118",
+        "name": "Amazon Hot-Selling 3D Embossed Soft Rubber Ornament 0.5Mm Quick Dry Gel Ink Pens - Tumbler & Drinkware Gift",
+        "category": "novelty-retractable-gel-pens",
+        "material": "Eco ABS / Soft Rubber / 0.5mm Gel Ink",
+        "moq": "100 pcs",
+        "price_usd": "$0.10",
+        "lead_time": "2-5 days sample, 7-15 days bulk"
+      },
+      {
+        "sku": "ZB-0119",
+        "name": "Party Favor Bulk Baseball Sports Match Helmet & Glove Backpack Clip-On Charm Keyring Summer Party Drinkware Sets - Custom Packaging Available",
+        "category": "straw-keychain-combo-sets",
+        "material": "Food-Grade BPA-Free PETG (Straws) / Soft PVC (Charms) / Food-Grade Silicone (Covers)",
+        "moq": "200 pcs",
+        "price_usd": "$0.10",
+        "lead_time": "2-5 days sample, 7-15 days bulk"
+      },
+      {
+        "sku": "ZB-0120",
+        "name": "Direct Manufacturer Super Plumber Adventure Game Boba Milk Tea Cafe Decorative Party Cup Decorations - Food Contact Safe Certified",
+        "category": "cartoon-pvc-straw-charms",
+        "material": "Food-Grade BPA-Free PETG (Straws) / Soft PVC (Charms) / Food-Grade Silicone (Covers)",
+        "moq": "200 pcs",
+        "price_usd": "$0.10",
+        "lead_time": "2-5 days sample, 7-15 days bulk"
+      },
+      {
+        "sku": "ZB-0121",
+        "name": "Factory Direct OEM American Football Gridiron Rugby Fruit Drink & Juice Party Tumbler Pvc Straw Charms - FOB Xiamen Rapid Dispatch",
+        "category": "cartoon-pvc-straw-charms",
+        "material": "Food-Grade BPA-Free PETG (Straws) / Soft PVC (Charms) / Food-Grade Silicone (Covers)",
+        "moq": "200 pcs",
+        "price_usd": "$0.10",
+        "lead_time": "2-5 days sample, 7-15 days bulk"
+      },
+      {
+        "sku": "ZB-0122",
+        "name": "Wholesale Custom Outer Space Astronaut & Rocket Spiral Crazy Loop Reusable PETG Crazy Loop Straws - Low MOQ Trial OEM",
+        "category": "spiral-drinking-straws",
+        "material": "Food-Grade BPA-Free PETG (Straws) / Soft PVC (Charms) / Food-Grade Silicone (Covers)",
+        "moq": "200 pcs",
+        "price_usd": "$0.10",
+        "lead_time": "2-5 days sample, 7-15 days bulk"
+      },
+      {
+        "sku": "ZB-0123",
+        "name": "BPA-Free Food-Grade Pixel Craft Block Gaming Theme Drinkware Tumbler Straw Accessory Curly Drinking Straws - Party & Event Supplies",
+        "category": "spiral-drinking-straws",
+        "material": "Food-Grade BPA-Free PETG (Straws) / Soft PVC (Charms) / Food-Grade Silicone (Covers)",
+        "moq": "200 pcs",
+        "price_usd": "$0.10",
+        "lead_time": "2-5 days sample, 7-15 days bulk"
+      },
+      {
+        "sku": "ZB-0124",
+        "name": "Custom Logo Bulk Sunny Summer Beach & Ocean Holiday Summer Seaside Coastal Drinkware Petg Party Straws - Tumbler & Drinkware Gift",
+        "category": "spiral-drinking-straws",
+        "material": "Food-Grade BPA-Free PETG (Straws) / Soft PVC (Charms) / Food-Grade Silicone (Covers)",
+        "moq": "200 pcs",
+        "price_usd": "$0.10",
+        "lead_time": "2-5 days sample, 7-15 days bulk"
+      }
+    ]
+  },
+  "05_manufacturing_quality": {
+    "daily_capacity": "100,000+ pcs spiral drinking straws / day",
+    "qa_standard": "ANSI/ASQ Z1.4 (ISO 2859-1) AQL 1.5 Major / 2.5 Minor",
+    "features": [
+      "100% Food-Grade Virgin PETG",
+      "BPA-Free",
+      "Smooth Burr-Free Chamfered Edges",
+      "Non-Toxic Soft PVC Drop-Molding"
+    ]
+  },
+  "06_certification_compliance": {
+    "standards": [
+      "FDA 21 CFR 177.1315",
+      "EU 10/2011",
+      "EC 1935/2004",
+      "LFGB Sections 30 & 31",
+      "CPSIA",
+      "CA Prop 65",
+      "REACH Annex XVII"
+    ]
+  },
+  "07_commercial_delivery": {
+    "fob_ports": [
+      "Xiamen Port",
+      "Quanzhou Port"
+    ],
+    "sample_lead_time": "2-5 days",
+    "mass_production_lead_time": "7-15 days",
+    "payment_terms": "T/T 30% deposit, 70% against B/L copy; L/C at sight; Alibaba Trade Assurance"
+  }
+}

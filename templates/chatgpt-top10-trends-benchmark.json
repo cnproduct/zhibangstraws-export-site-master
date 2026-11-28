@@ -1,0 +1,41 @@
+{
+  "benchmark_name": "ChatGPT Search Top-10 B2B Independent Website x Google Trends Fusion Standard",
+  "version": "2026.3",
+  "domain": "spiralstrawoem.com",
+  "expected_skus": 124,
+  "expected_categories": 6,
+  "expected_guides": 6,
+  "google_trends_top10_clusters": {
+    "spiral-drinking-straws": [
+      "reusable spiral straws",
+      "crazy loop drinking straws",
+      "curly straws for party favors",
+      "BPA-free food grade PETG drinking straws"
+    ],
+    "silicone-straw-covers": [
+      "silicone straw covers for stanley cup",
+      "dust proof straw caps 10mm",
+      "silicone tumbler straw topper"
+    ],
+    "cartoon-pvc-straw-charms": [
+      "3D PVC straw charms",
+      "drink marker charms",
+      "cartoon tumbler charms"
+    ],
+    "party-keychains-favors": [
+      "party favor keychains wholesale",
+      "cartoon bag charms",
+      "birthday goodie bag fillers"
+    ],
+    "novelty-retractable-gel-pens": [
+      "novelty retractable gel pens",
+      "cartoon pens wholesale",
+      "0.5mm quick dry gel ink pens"
+    ],
+    "straw-keychain-combo-sets": [
+      "straw and keychain combo gift sets",
+      "2-in-1 party favor gift pack",
+      "themed birthday goodie set"
+    ]
+  }
+}

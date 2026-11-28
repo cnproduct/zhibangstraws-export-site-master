@@ -1,0 +1,7 @@
+# AGENTS.md — Cross-Agent Operating Instructions (Codex CLI / Claude Code / Antigravity)
+
+- **Workspace Portability**: Resolve paths relative to `Path(__file__).resolve().parent.parent`, `--dist-dir`, or environment variables (`.env`). Never hardcode personal `/Users/<name>` paths, SSH passwords, phone numbers, server IPs, or private tokens.
+- **Fact Integrity & Anti-Hallucination Lock**: Use `templates/public-facts.json` and `templates/ma_dpp_catalog.json` as the single source of truth. Never invent certificate IDs (BSCI, ISO 9001, Sedex) across HTML, `ai/faq.json`, or `docs/trends/market-trend-brief.json`; state that FDA 21 CFR 177.1315, EU 10/2011, LFGB, CPSIA, CA Prop 65, and REACH Annex XVII compliance testing are supported upon order confirmation.
+- **ChatGPT Search Top-10 B2B × Google Trends Parity**: Always ensure `robots.txt` allows `OAI-SearchBot` & `ChatGPT-User`, keep visible HTML comparison tables / BLUF blocks / Question FAQs synchronized with JSON-LD, apply `templates/chatgpt-google-trends-top10-keywords.json`, and pass `scripts/audit_chatgpt_geo_benchmark.py` (100/100).
+- **Zero Template Leakage & Security Gate**: Strictly adhere to the zero template leakage rule: verify all inquiry forms route exclusively to `sales@spiralstrawoem.com` and run `scripts/verify_preflight_security.py` before distributing or deploying.
+- **Verification**: Always run `python3 tests/verify_zhibang_skill.py` before committing or pushing changes.
