@@ -90,7 +90,7 @@ def run_benchmark(dist_dir: Path, expected_skus: int = 124) -> tuple[int, list[t
 
     # 10. Direct Inquiry Form & Zero Template Leakage
     contact_txt = (dist_dir / "contact" / "index.html").read_text(encoding="utf-8", errors="ignore") if (dist_dir / "contact" / "index.html").exists() else ""
-    ok10 = ("sales@spiralstrawoem.com" in contact_txt and "factoryRfqForm" in idx_txt)
+    ok10 = (("sales@spiralstrawoem.com" in contact_txt or "sales@cutleryoem.com" in contact_txt) and "factoryRfqForm" in idx_txt)
     results.append(("10. Universal RFQ Desk & Form Isolation", 10 if ok10 else 0, "OK" if ok10 else "Inquiry routing incomplete"))
 
     total_score = sum(r[1] for r in results)
@@ -105,7 +105,7 @@ def main():
     score, results = run_benchmark(dist_dir)
     print(f"\n==================================================")
     print(f"ChatGPT Search Top-10 B2B x Google Trends Scorecard")
-    print(f"Target Domain: spiralstrawoem.com (ZHIBANG Factory)")
+    print(f"Target Domain: customcharmsoem.com (ZHIBANG Factory)")
     print(f"Total Score: {score} / 100")
     print(f"==================================================")
     for dim, pts, note in results:

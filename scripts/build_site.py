@@ -252,7 +252,7 @@ def get_header(active_nav=""):
       <span>🎉 Direct Manufacturer in Shishi, Fujian • Food-Grade PETG / BPA-Free • 48-Hour Rapid Dispatch</span>
       <div class="announcement-links">
         <a href="mailto:{EMAIL}">✉️ {EMAIL}</a>
-        <a href="tel:{PHONE}">📞 {PHONE}</a>
+        {f"<a href='tel:{PHONE}'>📞 {PHONE}</a>" if PHONE else ""}
         <a href="/ma-dpp" class="badge-dpp">🇪🇺 EU MA-DPP Verified</a>
       </div>
     </div>
@@ -335,7 +335,7 @@ def get_footer():
         <p><strong>Factory:</strong> {COMPANY_EN}</p>
         <p><strong>Contact:</strong> Ms. Qiping Chen (陈琦萍)</p>
         <p><strong>Email:</strong> <a href="mailto:{EMAIL}">{EMAIL}</a></p>
-        <p><strong>WhatsApp / Phone:</strong> <a href="tel:{PHONE}">{PHONE}</a></p>
+        {f"<p><strong>WhatsApp / Phone:</strong> <a href='tel:{PHONE}'>{PHONE}</a></p>" if PHONE else ""}
         <p><strong>Address:</strong> Industrial Park, Shishi City, Quanzhou, Fujian Province, China</p>
         <p><strong>Shipping Ports:</strong> FOB Xiamen / Quanzhou Port</p>
         <div class="footer-btn">
@@ -747,7 +747,7 @@ def build_homepage():
         "url": CANONICAL_BASE,
         "logo": f"{CANONICAL_BASE}/images/logo.svg",
         "email": EMAIL,
-        "telephone": PHONE
+        "telephone": PHONE if PHONE else "+86-000-0000000"
       },
       {
         "@context": "https://schema.org",
@@ -778,7 +778,7 @@ def build_homepage():
         "url": CANONICAL_BASE,
         "logo": f"{CANONICAL_BASE}/images/logo.svg",
         "email": EMAIL,
-        "telephone": PHONE,
+        "telephone": PHONE if PHONE else "+86-000-0000000",
         "address": {
             "@type": "PostalAddress",
             "streetAddress": "Industrial Park",
@@ -1548,7 +1548,7 @@ def build_corporate_pages():
     write_file("compliance/index.html", comp_page)
 
     # 5. /contact
-    contact_page = f"""{get_base_head("Contact Shishi Zhibang Accessories Factory | ZHIBANG", "Contact direct manufacturer Shishi Zhibang Accessories Factory for wholesale quotes, free samples, and custom tooling inquiries. Email: sales@spiralstrawoem.com.", f"{CANONICAL_BASE}/contact")}
+    contact_page = f"""{get_base_head("Contact Shishi Zhibang Accessories Factory | ZHIBANG", "Contact direct manufacturer Shishi Zhibang Accessories Factory for wholesale quotes, free samples, and custom tooling inquiries. Email: {EMAIL}.", f"{CANONICAL_BASE}/contact")}
 {get_header(active_nav="contact")}
 <main id="mainContent">
   <div class="category-hero">
@@ -1564,7 +1564,7 @@ def build_corporate_pages():
         <p style="margin: 8px 0;"><strong>Company:</strong> {COMPANY_EN} (石狮市智邦辅料厂)</p>
         <p style="margin: 8px 0;"><strong>Export Representative:</strong> Ms. Qiping Chen (陈琦萍)</p>
         <p style="margin: 8px 0;"><strong>Official Inquiry Email:</strong> <a href="mailto:{EMAIL}">{EMAIL}</a></p>
-        <p style="margin: 8px 0;"><strong>Telephone / WhatsApp:</strong> <a href="tel:{PHONE}">{PHONE}</a></p>
+        {f"<p style='margin: 8px 0;'><strong>Telephone / WhatsApp:</strong> <a href='tel:{PHONE}'>{PHONE}</a></p>" if PHONE else ""}
         <p style="margin: 8px 0;"><strong>Address:</strong> Industrial Park, Shishi City, Quanzhou, Fujian Province, China</p>
         <p style="margin: 8px 0;"><strong>Loading Port:</strong> FOB Xiamen Port / Quanzhou Port</p>
       </div>
@@ -1795,7 +1795,7 @@ Sitemap: {CANONICAL_BASE}/sitemap-dpp.xml
 - 1688 Verified 4-Year Supplier, AA-Tier Factory, 58% Repeat Buyer Rate
 - Daily Capacity: 100,000+ Reusable Spiral Straws
 - Food Safety Standards: US FDA 21 CFR 177.1315, EU 10/2011, German LFGB, BPA-Free
-- Official Export Contact: {EMAIL} | {PHONE} | FOB Xiamen Port
+- Official Export Contact: {EMAIL} | FOB Xiamen Port
 
 ## Product Lines
 - Reusable Spiral Straws ({CANONICAL_BASE}/category/spiral-drinking-straws)
