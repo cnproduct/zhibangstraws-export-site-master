@@ -11,11 +11,22 @@ import urllib.request
 import xml.etree.ElementTree as ET
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parent.parent
-DIST_DIR = ROOT / "dist"
-CONFIG = json.loads((ROOT / "zhibang_site_config.json").read_text(encoding="utf-8"))
+ROOT = Path(os.environ.get("SITE_ROOT", Path(__file__).resolve().parent.parent)).resolve()
+DIST_DIR = ROOT / "dist" if (ROOT / "dist").exists() else ROOT.parent / "dist"
 
-DOMAIN = CONFIG["domain"]
+cfg_file = ROOT / "zhibang_site_config.json"
+if not cfg_file.exists():
+    cfg_file = ROOT.parent / "zhibang_site_config.json"
+
+if cfg_file.exists():
+    CONFIG = json.loads(cfg_file.read_text(encoding="utf-8"))
+else:
+    CONFIG = {
+        "domain": os.environ.get("SITE_DOMAIN", "spiralstrawoem.com"),
+        "indexnow_key": os.environ.get("INDEXNOW_KEY", "a7f3c9e1b2d45860e9a18c3b4f7e2d9a")
+    }
+
+DOMAIN = CONFIG.get("domain", "spiralstrawoem.com")
 BASE_URL = f"https://www.{DOMAIN}"
 INDEXNOW_KEY = CONFIG.get("indexnow_key", "a7f3c9e1b2d45860e9a18c3b4f7e2d9a")
 
@@ -30,8 +41,8 @@ def push_indexnow(key=INDEXNOW_KEY):
                 if el.text and el.text not in urls:
                     urls.append(el.text)
 
-    # Write IndexNow key file to dist
-    (DIST_DIR / f"{key}.txt").write_text(key + "\n", encoding="utf-8")
+    if DIST_DIR.exists():
+        (DIST_DIR / f"{key}.txt").write_text(key + "\n", encoding="utf-8")
     
     payload = json.dumps({
         "host": f"www.{DOMAIN}",
