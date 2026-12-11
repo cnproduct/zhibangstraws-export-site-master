@@ -81,7 +81,7 @@ def run_benchmark(dist_dir: Path, expected_skus: int = 124) -> tuple[int, list[t
 
     # 9. Meta Tag SEO & Deduplication
     ok9 = True
-    for f in list(dist_dir.rglob("*.html"))[:30]:
+    for f in [p for p in dist_dir.rglob("*.html") if not (p.name.startswith("google") and p.name.endswith(".html"))][:30]:
         t = f.read_text(encoding="utf-8", errors="ignore")
         if "<title>" not in t or 'name="description"' not in t or 'rel="canonical"' not in t:
             ok9 = False

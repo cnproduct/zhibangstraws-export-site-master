@@ -2,7 +2,7 @@
 """
 RenWork Export KB Generator (V3.0 / Runtime V4)
 Company: Shishi Zhibang Accessories Factory (石狮市智邦辅料厂)
-Brand: ZHIBANG (智邦辅料, spiralstrawoem.com)
+Brand: ZHIBANG (customcharmsoem.com)
 Industry: party_supplies_and_accessories + drinkware_novelty
 """
 import json
@@ -56,7 +56,7 @@ def build_all():
 - **成立与平台资质**：2023-03-10 成立，1688 4 年诚信通、AA 级工厂、平台服务分 4.0（商品体验 5.0 满分）、回头率 58%、行业 TOP 20% 实力工厂
 - **实绩产能**：专业 PETG 挤出与热卷成型线、全自动 PVC 点胶滴塑机、食品级硅胶模压设备、日产螺旋吸管 100,000+ 支、48 小时闪电发货
 - **核心 SKU 库**：精选 {len(products)} 款跨境高转化派对饮品与文具全品类（可重复使用 PETG 螺旋吸管、30/40oz Stanley 杯硅胶防尘吸管帽、3D 软胶 PVC 吸管挂件与杯饰、卡通亚克力/软胶派对钥匙扣、按动创意造型速干中性笔、螺旋吸管+钥匙扣 2 合 1 伴手礼套装）
-- **对外联系方式合规**：对外站统一使用出口邮箱 `sales@spiralstrawoem.com` 与询盘表单，联系人陈琦萍女士。
+- **对外联系方式合规**：对外站统一使用出口邮箱 `sales@customcharmsoem.com` 与询盘表单，联系人陈琦萍女士。
 """)
 
     # 2. 01_sources_permissions

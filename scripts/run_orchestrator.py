@@ -1,13 +1,16 @@
 #!/usr/bin/env python3
 """
-Orchestrator for Shishi Zhibang Accessories Factory (spiralstrawoem.com).
+Orchestrator for Shishi Zhibang Accessories Factory (customcharmsoem.com).
 Builds Reddit CRED 2+1 Flywheel Schedule, Market Trend Brief, and MA-DPP EU Digital Product Passports.
 """
 import json
 from datetime import datetime, timezone
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parent.parent
+import os
+ROOT = Path(os.environ.get("SITE_ROOT", Path(__file__).resolve().parent.parent)).resolve()
+CFG = json.loads((ROOT / "zhibang_site_config.json").read_text(encoding="utf-8"))
+DOMAIN = CFG.get("domain", "customcharmsoem.com")
 DOCS_REDDIT = ROOT / "docs" / "reddit"
 DOCS_TRENDS = ROOT / "docs" / "trends"
 TEMPLATES = ROOT / "templates"
@@ -56,7 +59,7 @@ def generate_reddit_schedule():
                 "content_points": [
                     "Theme coordination: matching gaming controller spiral straws with soft PVC keychains",
                     "Packaging efficiency: custom printed Euro-slot header cards vs individual cellophane bags",
-                    "Factual mention: Sourcing from OEM source factories in Shishi, Fujian (spiralstrawoem.com / ZHIBANG)"
+                    "Factual mention: Sourcing from OEM source factories in Shishi, Fujian (customcharmsoem.com / ZHIBANG)"
                 ],
                 "compliance": "FTC clear disclosure, value-first representation"
             },
@@ -95,7 +98,7 @@ def generate_reddit_schedule():
                 "content_points": [
                     "Mold economics: $50-$80 tooling costs in China's accessory hubs vs $500+ domestic",
                     "Rapid 12-color automated dispensing: producing embossed 3D relief without bleeding",
-                    "Factual factory mention: Working with Shishi Zhibang factory (spiralstrawoem.com) for 48h dispatch"
+                    "Factual factory mention: Working with Shishi Zhibang factory (customcharmsoem.com) for 48h dispatch"
                 ],
                 "compliance": "FTC disclosure included"
             }
@@ -138,7 +141,7 @@ def generate_ma_dpp_catalog():
             "compliance": p["certifications"],
             "recyclability": "Recyclable (Code 1 / Code 7)",
             "circularity_standard": "EU PPWR 2025/40 Reusable Directive",
-            "passport_url": f"https://www.spiralstrawoem.com{p['dpp_url']}"
+            "passport_url": f"https://{DOMAIN}{p['dpp_url']}"
         })
     (TEMPLATES / "ma_dpp_catalog.json").write_text(json.dumps(dpp_records, indent=2, ensure_ascii=False), encoding="utf-8")
     print(f"Generated templates/ma_dpp_catalog.json with {len(dpp_records)} records.")

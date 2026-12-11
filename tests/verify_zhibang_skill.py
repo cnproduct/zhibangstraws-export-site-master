@@ -10,6 +10,8 @@ import sys
 from pathlib import Path
 
 SKILL_ROOT = Path(__file__).resolve().parent.parent
+if not (SKILL_ROOT / "SKILL.md").exists() and (SKILL_ROOT / "zhibangstraws-export-site-master" / "SKILL.md").exists():
+    SKILL_ROOT = SKILL_ROOT / "zhibangstraws-export-site-master"
 
 REQUIRED_SCRIPTS = [
     "build_kb.py",

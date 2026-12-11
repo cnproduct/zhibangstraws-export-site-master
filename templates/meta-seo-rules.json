@@ -1,17 +1,22 @@
 {
   "site_name": "ZHIBANG",
   "domain": "customcharmsoem.com",
-  "canonical_base": "https://www.customcharmsoem.com",
+  "canonical_base": "https://customcharmsoem.com",
   "title_rules": {
-    "max_length": 68,
-    "suffix": " | ZHIBANG Factory",
+    "min_length": 10,
+    "max_length": 65,
+    "suffix": " | ZHIBANG",
     "must_contain_brand": true
   },
   "description_rules": {
-    "min_length": 145,
-    "max_length": 165,
+    "min_length": 130,
+    "max_length": 160,
     "must_contain_cta": true,
-    "cta_phrases": ["Inquire for factory direct pricing & free samples.", "Contact direct factory for rapid quote & sample dispatch.", "Request factory catalog & low MOQ trial quote."]
+    "cta_phrases": [
+      "Request factory catalog, MOQ 100 pcs & 48h samples via sales@customcharmsoem.com.",
+      "Direct factory OEM pricing from $0.08/pc, MOQ 100 pcs & 48h sample dispatch.",
+      "FDA & EU compliant wholesale supply with 3-day custom PVC mold sampling."
+    ]
   },
   "keywords_rules": {
     "min_count": 5,

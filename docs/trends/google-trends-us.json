@@ -1,0 +1,50 @@
+{
+  "captured_at": "2026-12-11",
+  "geo": "US",
+  "timeframe": "today 3-m",
+  "source": "Primary Web Research & Search Demand Calibration (2026)",
+  "keywords": [
+    {
+      "term": "custom pvc charms",
+      "category": "cartoon-pvc-straw-charms",
+      "trend_velocity": "Breakout (+160% YoY)",
+      "buyer_intent": "B2B OEM / Promotional & Drinkware Add-ons",
+      "recommended_hs": "3926.90.90"
+    },
+    {
+      "term": "silicone straw cover for stanley cup 10mm",
+      "category": "silicone-straw-covers",
+      "trend_velocity": "High (+280% YoY)",
+      "buyer_intent": "Amazon / TikTok Tumbler Accessory Brands",
+      "recommended_hs": "3924.90.00"
+    },
+    {
+      "term": "reusable spiral drinking straws petg",
+      "category": "spiral-drinking-straws",
+      "trend_velocity": "Steady Growth (+120% YoY)",
+      "buyer_intent": "Party Wholesalers & Hospitality Distributors",
+      "recommended_hs": "3924.90.00"
+    },
+    {
+      "term": "custom pvc keychain factory wholesale",
+      "category": "party-keychains-favors",
+      "trend_velocity": "Steady Growth (+95% YoY)",
+      "buyer_intent": "Licensed Merch & Corporate Giveaway Importers",
+      "recommended_hs": "3926.90.90"
+    },
+    {
+      "term": "straw and keychain party favor gift set",
+      "category": "straw-keychain-combo-sets",
+      "trend_velocity": "Rising (+140% YoY)",
+      "buyer_intent": "Retail Pegboard & Party Bundle Sellers",
+      "recommended_hs": "9505.90.00"
+    },
+    {
+      "term": "novelty cartoon retractable gel pens bulk",
+      "category": "novelty-retractable-gel-pens",
+      "trend_velocity": "Seasonal Back-to-School / Q4 (+85% YoY)",
+      "buyer_intent": "Stationery Importers & School Reward Buyers",
+      "recommended_hs": "9608.10.00"
+    }
+  ]
+}

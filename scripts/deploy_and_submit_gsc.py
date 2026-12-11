@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Deployment, IndexNow Broadcast & GSC Sitemap Submitter for ZHIBANG (spiralstrawoem.com).
+Deployment, IndexNow Broadcast & GSC Sitemap Submitter for ZHIBANG (customcharmsoem.com).
 """
 import argparse
 import json
@@ -22,16 +22,16 @@ if cfg_file.exists():
     CONFIG = json.loads(cfg_file.read_text(encoding="utf-8"))
 else:
     CONFIG = {
-        "domain": os.environ.get("SITE_DOMAIN", "spiralstrawoem.com"),
+        "domain": os.environ.get("SITE_DOMAIN", "customcharmsoem.com"),
         "indexnow_key": os.environ.get("INDEXNOW_KEY", "a7f3c9e1b2d45860e9a18c3b4f7e2d9a")
     }
 
-DOMAIN = CONFIG.get("domain", "spiralstrawoem.com")
-BASE_URL = f"https://www.{DOMAIN}"
+DOMAIN = CONFIG.get("domain", "customcharmsoem.com")
+BASE_URL = f"https://{DOMAIN}"
 INDEXNOW_KEY = CONFIG.get("indexnow_key", "a7f3c9e1b2d45860e9a18c3b4f7e2d9a")
 
 def push_indexnow(key=INDEXNOW_KEY):
-    print(f"[INDEXNOW] Broadcasting sitemap URLs to IndexNow API...")
+    print(f"[INDEXNOW] Broadcasting sitemap URLs to IndexNow API for {DOMAIN}...")
     urls = []
     for sm in ("sitemap.xml", "sitemap-dpp.xml"):
         p = DIST_DIR / sm
@@ -43,9 +43,9 @@ def push_indexnow(key=INDEXNOW_KEY):
 
     if DIST_DIR.exists():
         (DIST_DIR / f"{key}.txt").write_text(key + "\n", encoding="utf-8")
-    
+
     payload = json.dumps({
-        "host": f"www.{DOMAIN}",
+        "host": DOMAIN,
         "key": key,
         "keyLocation": f"{BASE_URL}/{key}.txt",
         "urlList": urls
@@ -54,7 +54,7 @@ def push_indexnow(key=INDEXNOW_KEY):
     req = urllib.request.Request(
         "https://api.indexnow.org/indexnow",
         data=payload,
-        headers={"Content-Type": "application/json"},
+        headers={"Content-Type": "application/json; charset=utf-8", "User-Agent": "curl/8.7.1"},
         method="POST"
     )
     try:
