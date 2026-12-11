@@ -111,7 +111,8 @@
 
     for (const sm of ['sitemap.xml', 'sitemap-dpp.xml']) {
       try {
-        await page.fill('css:input[aria-label*="sitemap" i], input[placeholder*="sitemap" i], input[aria-label*="站点地图"], input[placeholder*="站点地图"]', sm);
+        const smVal = activePrefix.startsWith('sc-domain:') ? `https://${domain}/${sm}` : sm;
+        await page.fill('css:input[aria-label*="sitemap" i], input[placeholder*="sitemap" i], input[aria-label*="站点地图"], input[placeholder*="站点地图"]', smVal);
         await page.waitForTimeout(600);
         await page.evaluate(() => {
           const btn = [...document.querySelectorAll('button, [role="button"]')].find(b => /^(submit|提交)$/i.test((b.innerText || '').trim()) && b.getBoundingClientRect().width > 0);
